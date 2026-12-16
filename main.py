@@ -13,7 +13,8 @@ LINE = (
     "minutes so the lavender stays bright over the woods.\n"
     "3. Pour slowly at 55C, centre the wick with a peg, and leave "
     "undisturbed for 24 hours.\n"
-    "4. Trim the wick to 5mm. Cure 7-14 days before the first burn.\n"
+    "4. Trim the wick to 5mm. Cure 7-14 days before the first burn, "
+    "lid on, so the woods settle under the lavender.\n"
     "Safety: burn on a heatproof surface, never unattended, at most 4 "
     "hours, and stop with 1cm of wax left."
 )
